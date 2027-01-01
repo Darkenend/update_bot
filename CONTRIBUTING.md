@@ -3,6 +3,38 @@
 Thanks for helping improve Update Bot. The application source, tests, and
 Cargo package are in the repository root.
 
+In this development, we strictly adhere to [Gitflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) to ensure a standard way of work and make sure stuff gets orderly pushed.
+
+## Branches
+
+### main
+
+The current release version of the code, containing production-ready releases.
+
+### develop
+
+The integration branch for active development and completed feature work.
+
+### feature
+
+Branches for new functionality, created from `develop` and merged back into `develop`.
+
+### release
+
+Branches that prepare an upcoming release, created from `develop` and merged into `main` and `develop`.
+
+### hotfix
+
+Branches that fix production issues, created from `main` and merged into `main` and `develop`.
+
+### support
+
+Branches that maintain older released versions for long-term support.
+
+### Version tag
+
+We don't use any version tags, it's simply [semantic versioning](https://semver.org/).
+
 ## Development setup
 
 Install Rust with support for the 2024 edition. To run the bot locally, copy
