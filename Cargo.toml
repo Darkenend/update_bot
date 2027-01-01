@@ -1,5 +1,5 @@
 [package]
-name = "UpdateBot"
+name = "update_bot"
 version = "0.1.0"
 edition = "2024"
 
@@ -7,6 +7,14 @@ edition = "2024"
 fluxer-core     = { version = "0.3.1", default-features = false }
 fluxer-builders = "0.3.1"
 fluxer-rest     = "0.3.1"
+fluxer-types    = "0.3.1"
 tokio           = { version = "1", features = ["rt-multi-thread", "macros"] }
 tracing-subscriber = { version = "0.3", features = ["env-filter"] }
 tracing            = "0.1"
+dotenvy            = "0.15"
+reqwest            = { version = "0.12", default-features = false, features = ["rustls-tls"] }
+rss                = "2"
+regex              = "1"
+chrono             = "0.4"
+quick-xml          = "0.41"
+html2md            = "0.2"
