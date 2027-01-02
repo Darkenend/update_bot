@@ -28,6 +28,10 @@ pub(crate) const GAME_CATALOG: &[GameDefinition] = &[
         key: "gfl2_haoplay",
         display_name: "Girls' Frontline 2: Exilium (Haoplay)",
     },
+    GameDefinition {
+        key: "poe2",
+        display_name: "Path of Exile 2",
+    },
 ];
 
 /// Parses `ENABLED_GAMES` into the set of feed keys to monitor.
