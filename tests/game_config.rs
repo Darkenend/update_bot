@@ -14,9 +14,9 @@ fn defaults_to_all_games() {
 #[test]
 fn parses_a_case_insensitive_comma_separated_game_list() {
     assert_eq!(
-        game_config::parse_enabled_games(Some(" Deadlock, GFL2_HAOPLAY,deadlock ".to_owned()))
+        game_config::parse_enabled_games(Some(" Deadlock, GFL2_HAOPLAY,POE2,deadlock ".to_owned()))
             .unwrap(),
-        HashSet::from(["deadlock", "gfl2_haoplay"])
+        HashSet::from(["deadlock", "gfl2_haoplay", "poe2"])
     );
 }
 

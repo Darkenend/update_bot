@@ -266,6 +266,7 @@ async fn check_all_game_updates(
         games::deadlock::DeadlockFeed => "deadlock",
         games::teamfortress2::TeamFortress2Feed => "teamfortress2",
         games::gfl2_haoplay::GFL2HaoplayFeed => "gfl2_haoplay",
+        games::poe2::POE2Feed => "poe2",
     )
 }
 
