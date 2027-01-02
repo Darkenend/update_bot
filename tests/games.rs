@@ -22,6 +22,10 @@ mod teamfortress2;
 #[path = "../src/games/gfl2_haoplay.rs"]
 mod gfl2_haoplay;
 
+#[allow(dead_code)]
+#[path = "../src/games/poe2.rs"]
+mod poe2;
+
 #[path = "games/deadlock.rs"]
 mod deadlock_tests;
 
@@ -33,3 +37,6 @@ mod teamfortress2_tests;
 
 #[path = "games/gfl2_haoplay.rs"]
 mod gfl2_haoplay_tests;
+
+#[path = "games/poe2.rs"]
+mod poe2_tests;

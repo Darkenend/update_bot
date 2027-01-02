@@ -23,6 +23,7 @@ Currently it does feature a web interface or anything as the idea is that this b
 | `deadlock` | Deadlock |
 | `teamfortress2` | Team Fortress 2 |
 | `gfl2_haoplay` | Girls' Frontline 2: Exilium (Haoplay) |
+| `poe2` | Path of Exile 2 |
 
 ## Requirements
 
@@ -47,7 +48,7 @@ Edit `.env` with your bot token and channel ID:
 ```dotenv
 BOT_TOKEN=your_bot_token
 UPDATE_CHANNEL_ID=your_channel_id
-ENABLED_GAMES=marathon,deadlock,teamfortress2,gfl2_haoplay
+ENABLED_GAMES=marathon,deadlock,teamfortress2,gfl2_haoplay,poe2
 RUST_LOG=info
 ```
 
